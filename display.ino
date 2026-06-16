@@ -1,6 +1,7 @@
 void playMenuMusic() {
   if (!menuMusicPlaying) {
-    meuDFPlayer.playFolder(1, 1);
+    meuDFPlayer.volume(map(menuVolume, 0, 100, 0, 30));
+    meuDFPlayer.playFolder(2, 5);
     menuMusicPlaying = true;
     menuMusicStartTime = millis();
     loopCommandSent = false;

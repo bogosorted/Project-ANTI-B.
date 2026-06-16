@@ -36,11 +36,5 @@ A base de código está refatorada e modularizada para facilitar a manutenção.
 
 ## Funcionalidades Principais
 1. **Sistema de Vidas:** Penalidades (erros de lógica ou corte de fios incorretos) aceleram os batimentos cardíacos. 3 erros resultam em Game Over instantâneo.
-2. **Navegação Analógica:** O potenciômetro esquerdo age como o scroll principal do sistema operacional.
+2. **Analógico:** O potenciômetro esquerdo age como o scroll principal do sistema operacional, modulos de corte de fios, reconhecimento de cartões pelo leitor de rfid entre outros.
 3. **EEPROM Ranking:** Gravação persistente do tempo real de desarme para registro de recordes de Speedrun.
-
-## Como Compilar e Rodar
-1. Instale a Arduino IDE (1.8+ ou 2.x).
-2. Adicione as bibliotecas dependentes: U8g2, DFRobotDFPlayerMini, MFRC522.
-3. Abra anti_b_main.ino e selecione a placa Arduino Mega 2560.
-4. Compile e faça o Upload.

@@ -14,8 +14,8 @@ void drawActiveModule() {
   if (type == 0) {
     int w1 = u8g2.getStrWidth("Cortador Ativo.");
     u8g2.drawStr((128 - w1) / 2, 31, "Cortador Ativo.");
-    int w2 = u8g2.getStrWidth("Aguardando cut...");
-    u8g2.drawStr((128 - w2) / 2, 43, "Aguardando cut...");
+    int w2 = u8g2.getStrWidth("Aguardando corte...");
+    u8g2.drawStr((128 - w2) / 2, 43, "Aguardando corte...");
   } else if (type == 1) {
     int frameX = 20;
     u8g2.drawFrame(frameX, 22, 30, 30);
@@ -48,8 +48,8 @@ void drawActiveModule() {
     sprintf(signalStr, "Sinal: %s", modVal1 == 0 ? "ALPHA" : "BETA");
     int w1 = u8g2.getStrWidth(signalStr);
     u8g2.drawStr((128 - w1) / 2, 28, signalStr);
-    int w2 = u8g2.getStrWidth("Aguardando cut...");
-    u8g2.drawStr((128 - w2) / 2, 40, "Aguardando cut...");
+    int w2 = u8g2.getStrWidth("Aguardando corte...");
+    u8g2.drawStr((128 - w2) / 2, 40, "Aguardando corte...");
   } else if (type == 5) {
     String names[5] = {"ALPHA", "BETA", "GAMMA", "DELTA", "OMEGA"};
     char protectionStr[20];

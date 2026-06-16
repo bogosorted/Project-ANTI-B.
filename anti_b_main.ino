@@ -219,7 +219,7 @@ void setup() {
   u8g2.clearBuffer(); 
   
   u8g2.setFont(u8g2_font_4x6_tr);
-  int wProject = u8g2.getStrWidth("Project");
+  int wProject = u8g2.getStrWidth("Projeto");
   
   u8g2.setFont(u8g2_font_ncenB08_tr); 
   int wAntiB = u8g2.getStrWidth("ANTI B.");
@@ -232,7 +232,7 @@ void setup() {
   int logoStartX = startX + maxTextWidth + 10;
   
   u8g2.setFont(u8g2_font_4x6_tr);
-  u8g2.drawStr(startX + (maxTextWidth - wProject)/2, 28, "Project");
+  u8g2.drawStr(startX + (maxTextWidth - wProject)/2, 28, "Projeto");
   
   u8g2.setFont(u8g2_font_ncenB08_tr);
   u8g2.drawStr(startX + (maxTextWidth - wAntiB)/2, 40, "ANTI B.");

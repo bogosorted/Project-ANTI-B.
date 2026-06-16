@@ -10,8 +10,8 @@ void drawScreenMenu() {
     selectedOption = map(rawReadingPot1, 0, 1022, 0, 7);
     if (selectedOption >= 7) selectedOption = 6; 
 
-    int wT = u8g2.getStrWidth("ANTI B.");
-    u8g2.drawStr((128 - wT) / 2, 10, "ANTI B.");
+    int wT = u8g2.getStrWidth("Projeto ANTI B.");
+    u8g2.drawStr((128 - wT) / 2, 10, "Projeto ANTI B.");
     u8g2.drawLine(0, 13, 128, 13);
 
     static int menuWindow = 0;
